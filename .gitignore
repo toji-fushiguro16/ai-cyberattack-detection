@@ -1,0 +1,20 @@
+# Data (large files - don't commit datasets to GitHub)
+data/*.txt
+data/*.csv
+
+# Models & outputs (generated, large binary files)
+models/*.keras
+models/*.pkl
+outputs/*.png
+predictions.csv
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# OS/editor
+.vscode/
+.DS_Store
